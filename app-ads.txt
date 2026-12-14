@@ -1,3 +1,1 @@
-# Tallyon app-ads.txt
-# AdMob 게시자 ID(pub-…)를 연결할 때 아래 형식의 한 줄을 추가합니다.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1565895135794991, DIRECT, f08c47fec0942fa0
